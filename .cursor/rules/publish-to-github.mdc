@@ -1,0 +1,22 @@
+---
+description: Publish local folders or git repositories to GitHub quickly.
+globs:
+  - "**/*"
+alwaysApply: false
+---
+
+Use this rule when the user asks to publish, push, submit, upload, or release a local folder/repository to GitHub.
+
+Read `AGENTS.md` and follow its defaults:
+
+- Create a public GitHub repo when the remote does not exist.
+- Commit local changes.
+- Set or update `origin`.
+- Push the current branch, or `main` for new repos.
+- Do not open a PR unless explicitly requested.
+
+Prefer:
+
+```bash
+python scripts/publish_to_github.py --source-path "<local-directory>" --repo-name "<repo-name>"
+```

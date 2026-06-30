@@ -13,16 +13,25 @@ Do not open a PR unless the user explicitly asks for one.
 
 ## Fast Path
 
-Prefer the bundled script:
+Prefer the cross-platform Python script:
 
 ```powershell
-& "$env:USERPROFILE\.codex\skills\publish-to-github\scripts\publish_to_github.ps1" `
+python ".\scripts\publish_to_github.py" `
+  --source-path "<local-directory>" `
+  --repo-name "<repo-name>" `
+  --commit-message "Initial commit"
+```
+
+On Windows, the PowerShell script is also available:
+
+```powershell
+& ".\scripts\publish_to_github.ps1" `
   -SourcePath "<local-directory>" `
   -RepoName "<repo-name>" `
   -CommitMessage "Initial commit"
 ```
 
-The script handles:
+The scripts handle:
 
 - `git init` when the directory is not already a repository.
 - Minimal `README.md` creation when missing.
