@@ -1,0 +1,3 @@
+display_name: Publish to GitHub
+short_description: Publish local folders to GitHub fast.
+default_prompt: Publish this local directory to a public GitHub repository. If the remote repository does not exist, create it, commit local changes, push the branch, and return the repository URL, branch, and commit.
